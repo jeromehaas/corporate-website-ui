@@ -1,0 +1,44 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const themen = [
+  "Handy bedienen, Schritt für Schritt",
+  "PC-Grundlagen für den Alltag",
+  "E-Mail und WhatsApp sicher nutzen",
+  "Social Media verstehen",
+  "Spam, Betrug und Phishing erkennen",
+  "Viren und Schutzmassnahmen",
+  "AI im Alltag, Chancen und Risiken",
+  "Content-Gefahren und Fake News",
+];
+---
+
+<SiteLayout title="Schulungen · Multimedia Stammtisch Luzern" description="Kurse für sicheres und souveränes Bewegen im digitalen Alltag, speziell für Seniorinnen und Senioren.">
+  <section class="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center md:py-20">
+    <div>
+      <h1 class="font-serif text-4xl font-semibold text-primary md:text-5xl">Schulungen</h1>
+      <p class="mt-4 text-lg text-muted-foreground">
+        Verständliche Kurse, die Sie im digitalen Alltag sicherer machen, von Smartphone und E-Mail bis zu Internet-Sicherheit, Betrug und AI. Mit besonderem Fokus auf Seniorinnen und Senioren.
+      </p>
+      <div class="mt-6">
+        <a href="mailto:info@multimedia-stammtisch.ch?subject=Kursinteresse" class="inline-flex items-center justify-center rounded-lg bg-primary px-6 py-3 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90">
+          Kursinteresse mitteilen
+        </a>
+      </div>
+    </div>
+    <img src="/assets/schulung.jpg" alt="Schulung im warmen, freundlichen Lernumfeld" width="1280" height="896" loading="lazy" class="aspect-[4/3] w-full rounded-3xl object-cover shadow-soft"/>
+  </section>
+  <section class="mx-auto max-w-6xl px-4 pb-16">
+    <h2 class="font-serif text-2xl font-semibold text-primary md:text-3xl">Kursinhalte</h2>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+      {themen.map((t) => (
+        <li class="flex items-start gap-3 rounded-xl border border-border bg-card p-4">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0 text-accent">
+            <path d="M20 6 9 17l-5-5"/>
+          </svg>
+          <span class="text-foreground">{t}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+</SiteLayout>

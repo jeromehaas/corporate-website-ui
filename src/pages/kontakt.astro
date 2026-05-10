@@ -1,0 +1,101 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+
+<SiteLayout title="Kontakt · Multimedia Stammtisch Luzern" description="Besuchen Sie uns an der Winkelriedstrasse 64 in 6003 Luzern oder schreiben Sie uns eine E-Mail.">
+    <section class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+        <div class="max-w-2xl">
+            <h1 class="font-serif text-4xl font-semibold text-primary md:text-5xl">Kontakt</h1>
+            <p class="mt-4 text-lg text-muted-foreground">
+                Kommen Sie persönlich vorbei oder schreiben Sie uns eine kurze E-Mail. Wir freuen uns auf Sie!
+            </p>
+        </div>
+        <div class="mt-12 grid gap-10 lg:grid-cols-2">
+            <div class="space-y-6">
+                <div class="rounded-2xl border border-border bg-card p-6">
+                    <h2 class="font-serif text-xl font-semibold text-primary">So erreichen Sie uns</h2>
+                    <p class="mt-3 flex items-start gap-2 text-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0 text-accent">
+                            <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Multimedia Stammtisch GmbH<br/>Winkelriedstrasse 64<br/>6003 Luzern</span>
+                    </p>
+                    <p class="mt-3 flex items-start gap-2 text-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0 text-accent">
+                            <rect width="20" height="16" x="2" y="4" rx="2"/>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                        </svg>
+                        <a href="mailto:info@multimedia-stammtisch.ch" class="hover:text-primary">info@multimedia-stammtisch.ch</a>
+                    </p>
+                    <div class="mt-3 flex items-start gap-2 text-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0 text-accent">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        <div>
+                            <div>Mo–Fr: 09:00–18:30</div>
+                            <div>Sa: 09:00–16:00</div>
+                            <div class="text-muted-foreground">So: geschlossen</div>
+                        </div>
+                    </div>
+                    <a href="https://maps.app.goo.gl/eRP2hZKyZVNXpYSN9" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90">
+                        Route auf Google Maps öffnen
+                    </a>
+                </div>
+                <div class="aspect-[16/10] w-full overflow-hidden rounded-2xl border border-border">
+                    <iframe title="Standort Multimedia Stammtisch auf Google Maps" src="https://www.google.com/maps?q=Winkelriedstrasse+64,+6003+Luzern&output=embed" class="h-full w-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h2 class="font-serif text-xl font-semibold text-primary">Wegbeschreibung</h2>
+                <div class="rounded-2xl border border-border bg-card p-5">
+                    <div class="flex items-center gap-2 text-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent">
+                            <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5 10 7.59 8 12 8 12H4z"/>
+                            <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 2.09 2 6.5 2 6.5h4z"/>
+                            <path d="M16 20h4"/>
+                            <path d="M4 16h4"/>
+                        </svg>
+                        <h3 class="font-serif text-lg font-semibold">Zu Fuss</h3>
+                    </div>
+                    <p class="mt-2 text-sm text-muted-foreground">
+                        Zentral neben dem Bundesplatz, 50 Meter von Migros Luzern Waldstätter an der Winkelriedstrasse 64, 6003 Luzern.
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-border bg-card p-5">
+                    <div class="flex items-center gap-2 text-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent">
+                            <path d="M8 6v6"/>
+                            <path d="M16 6v6"/>
+                            <path d="M2 12h20"/>
+                            <path d="M18 18h2"/>
+                            <path d="M4 18h2"/>
+                            <rect width="16" height="16" x="4" y="4" rx="2"/>
+                            <path d="M4 20v1"/>
+                            <path d="M20 20v1"/>
+                        </svg>
+                        <h3 class="font-serif text-lg font-semibold">Mit dem ÖV</h3>
+                    </div>
+                    <p class="mt-2 text-sm text-muted-foreground">
+                        2 Minuten von der Haltestelle Luzern Bundesplatz entfernt.
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-border bg-card p-5">
+                    <div class="flex items-center gap-2 text-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent">
+                            <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+                            <circle cx="7" cy="17" r="2"/>
+                            <path d="M9 17h6"/>
+                            <circle cx="17" cy="17" r="2"/>
+                        </svg>
+                        <h3 class="font-serif text-lg font-semibold">Mit dem Auto</h3>
+                    </div>
+                    <p class="mt-2 text-sm text-muted-foreground">
+                        In der Winkelriedstrasse stehen einige Seitenparkplätze zur Verfügung, die jedoch nur eingeschränkt frei sind. Alternativ erreichen Sie uns bequem über das nahegelegene Parkhaus Hirzenmatt, von dort sind es rund 3 Minuten zu Fuss bis zum Geschäft.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</SiteLayout>

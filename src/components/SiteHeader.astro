@@ -1,0 +1,80 @@
+---
+const currentPath = Astro.url.pathname;
+
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/leistungen', label: 'Leistungen' },
+  { href: '/preise', label: 'Preise' },
+  { href: '/schulungen', label: 'Schulungen' },
+  { href: '/ueber-uns', label: 'Über uns' },
+  { href: '/kontakt', label: 'Kontakt' },
+];
+
+function isActive(href: string) {
+  if (href === '/') return currentPath === '/';
+  return currentPath.startsWith(href);
+}
+---
+
+<header class="sticky top-0 z-40 border-b border-[oklch(0.86_0.025_82/0.6)] bg-[oklch(0.972_0.014_86/0.8)] backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+    <a href="/" class="flex items-center gap-3">
+      <img src="/assets/logo.png" alt="Multimedia Stammtisch Logo" class="h-14 w-auto object-contain" />
+    </a>
+    <nav class="hidden items-center gap-1 md:flex">
+      {nav.map((n) => (
+          <a href={n.href} class={`rounded-md px-3 py-2 text-sm font-medium transition-colors hover:text-primary ${isActive(n.href) ? 'bg-secondary text-primary' : 'text-foreground/80 hover:bg-secondary'}`}>
+          {n.label}
+        </a>
+      ))}
+    </nav>
+    <button
+      id="mobile-menu-btn"
+      class="rounded-md p-2 text-primary md:hidden"
+      aria-label="Menü öffnen"
+      aria-expanded="false"
+    >
+      <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="4" x2="20" y1="6" y2="6"/>
+        <line x1="4" x2="20" y1="12" y2="12"/>
+        <line x1="4" x2="20" y1="18" y2="18"/>
+      </svg>
+      <svg id="icon-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden">
+        <path d="M18 6 6 18"/>
+        <path d="m6 6 12 12"/>
+      </svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="hidden border-t border-[oklch(0.86_0.025_82/0.6)] bg-[oklch(0.972_0.014_86)] md:hidden">
+    <div class="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3">
+      {nav.map((n) => (
+          <a href={n.href} class={`rounded-md px-3 py-2 text-base font-medium transition-colors hover:bg-secondary ${ isActive(n.href) ? 'bg-secondary text-primary' : 'text-foreground/80' }`}>
+            {n.label}
+          </a>
+      ))}
+    </div>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const iconMenu = document.getElementById('icon-menu');
+  const iconX = document.getElementById('icon-x');
+
+  btn?.addEventListener('click', () => {
+    const isOpen = !menu?.classList.contains('hidden');
+    
+    if (isOpen) {
+      menu?.classList.add('hidden');
+      iconMenu?.classList.remove('hidden');
+      iconX?.classList.add('hidden');
+      btn?.setAttribute('aria-expanded', 'false');
+    } else {
+      menu?.classList.remove('hidden');
+      iconMenu?.classList.add('hidden');
+      iconX?.classList.remove('hidden');
+      btn?.setAttribute('aria-expanded', 'true');
+    }
+  });
+</script>

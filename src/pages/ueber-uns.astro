@@ -1,0 +1,58 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+
+<SiteLayout title="Über uns · Multimedia Stammtisch Luzern" description="Lernen Sie unseren Laden in Luzern kennen: lokale Beratung, persönlicher Support und verständliche Hilfe rund um Technik.">
+  <section class="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center md:py-20">
+    <div>
+      <h1 class="font-serif text-4xl font-semibold text-primary md:text-5xl">Ihr Technikerlebnis, unsere Leidenschaft</h1>
+      <p class="mt-4 text-lg text-muted-foreground">
+        Multimedia Stammtisch ist mehr als ein Geschäft. Es ist ein lokaler Treffpunkt für alle, die im digitalen Alltag eine helfende Hand suchen. Bei uns gibt es ehrliche Beratung, persönlichen Service und verständliche Lösungen.
+      </p>
+      <p class="mt-3 text-muted-foreground">
+        Wir glauben an Technik mit menschlicher Note: Zeit nehmen, zuhören, in Ruhe erklären und dann gemeinsam die passende Lösung finden.
+      </p>
+    </div>
+    <img  src="/assets/beratung.jpg" alt="Persönliche Beratung am warmen Holztisch" width="1280" height="896" loading="lazy"  class="aspect-[4/3] w-full rounded-3xl object-cover shadow-soft"/>
+  </section>
+  <section class="mx-auto max-w-6xl px-4 pb-16">
+    <h2 class="font-serif text-3xl font-semibold text-primary md:text-4xl">Das Team</h2>
+    <div class="mt-8 grid gap-6">
+      <article class="rounded-2xl border border-border bg-card p-6 shadow-sm md:flex md:gap-6">
+        <img src="/assets/mike.jpg" alt="Mike Stam, Inhaber" class="h-40 w-40 flex-none rounded-2xl object-cover" />
+        <div class="mt-4 md:mt-0">
+          <h3 class="font-serif text-2xl font-semibold text-primary">Mike Stam</h3>
+          <p class="text-sm font-medium text-accent">Inhaber / Gründer</p>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">
+            Mit dem Laden in Luzern möchte ich einen Ort schaffen, an dem Menschen unkompliziert Hilfe bei digitalen Fragen, Geräten, Reparaturen und Multimedia Lösungen erhalten. Mein Ziel ist es, Technik verständlich, persönlich und vertrauenswürdig zu machen.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="mx-auto max-w-6xl px-4 pb-16">
+    <div class="grid gap-6 md:grid-cols-3">
+      <img src="/assets/hero-shop.jpg"  alt="Ladenansicht"  width="1536"  height="1024" loading="lazy" class="aspect-[4/3] w-full rounded-2xl object-cover md:col-span-2"/>
+      <div class="rounded-2xl bg-primary p-6 text-primary-foreground">
+        <h2 class="font-serif text-2xl font-semibold">Besuchen Sie uns</h2>
+        <p class="mt-3 flex items-start gap-2 text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0 text-primary-foreground">
+            <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>Winkelriedstrasse 64<br/>6003 Luzern</span>
+        </p>
+        <p class="mt-3 flex items-start gap-2 text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-0.5 shrink-0 text-primary-foreground">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <span>Mo–Fr 09:00–18:30<br/>Sa 09:00–16:00</span>
+        </p>
+        <a  href="/kontakt"class="mt-5 inline-flex items-center justify-center rounded-lg bg-primary-foreground px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary-foreground/90">
+          Kontakt aufnehmen
+        </a>
+      </div>
+    </div>
+  </section>
+</SiteLayout>

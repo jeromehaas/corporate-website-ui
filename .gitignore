@@ -1,0 +1,7 @@
+.env
+.env.production
+.DS_Store
+.idea/
+.astro/
+dist/
+node_modules/
